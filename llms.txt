@@ -1,0 +1,46 @@
+# Cómo construir chatbots empresariales
+
+> Diseñar, construir y operar el chatbot de una empresa de punta a punta: diseño conversacional, tipos de bot y patrón híbrido, canales como WhatsApp y la web, traspaso a humano, pagos seguros en el chat, costo por conversación, métricas, gobierno y el proyecto de implementación.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/chatbots-empresariales/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/chatbots-empresariales/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/chatbots-empresariales/temario.md)
+
+## Parte 1 · El mapa
+
+- [01. Qué es un chatbot empresarial](https://aaramirez.github.io/chatbots-empresariales/01-que-es-un-chatbot-empresarial.md)
+- [02. Reglas, NLU, LLM y agentes](https://aaramirez.github.io/chatbots-empresariales/02-tipos-de-bot.md)
+
+## Parte 2 · Diseñar la conversación
+
+- [03. Principios, tono y primer mensaje](https://aaramirez.github.io/chatbots-empresariales/03-principios-tono-y-primer-mensaje.md)
+- [04. Flujos y respaldo](https://aaramirez.github.io/chatbots-empresariales/04-flujos-y-respaldo.md)
+
+## Parte 3 · La plataforma por dentro
+
+- [05. Capas y patrón híbrido](https://aaramirez.github.io/chatbots-empresariales/05-arquitectura-de-la-plataforma.md)
+- [06. Diálogo, sesión y memoria](https://aaramirez.github.io/chatbots-empresariales/06-dialogo-sesion-y-memoria.md)
+- [07. La base de conocimiento](https://aaramirez.github.io/chatbots-empresariales/07-base-de-conocimiento.md)
+
+## Parte 4 · Canales, personas y flujos del negocio
+
+- [08. Canales y omnicanalidad](https://aaramirez.github.io/chatbots-empresariales/08-canales-y-omnicanalidad.md)
+- [09. Traspaso a humano](https://aaramirez.github.io/chatbots-empresariales/09-traspaso-a-humano.md)
+- [10. Atención, enrutamiento y ventas](https://aaramirez.github.io/chatbots-empresariales/10-atencion-enrutamiento-y-ventas.md)
+- [11. Deuda, pagos y tickets](https://aaramirez.github.io/chatbots-empresariales/11-deuda-pagos-y-tickets.md)
+
+## Parte 5 · Seguro, económico y medido
+
+- [12. Seguridad y guardrails](https://aaramirez.github.io/chatbots-empresariales/12-seguridad-y-guardrails.md)
+- [13. Costo por conversación](https://aaramirez.github.io/chatbots-empresariales/13-costo-por-conversacion.md)
+- [14. Medir y mejorar](https://aaramirez.github.io/chatbots-empresariales/14-medir-y-mejorar.md)
+
+## Parte 6 · Cambiar sin romper y llevarlo a producción
+
+- [15. Pruebas, versiones y gobierno](https://aaramirez.github.io/chatbots-empresariales/15-pruebas-versiones-y-gobierno.md)
+- [16. Prompts de producción](https://aaramirez.github.io/chatbots-empresariales/16-prompts-chatbot-produccion.md)
+- [17. El proyecto de implementación](https://aaramirez.github.io/chatbots-empresariales/17-el-proyecto-de-implementacion.md)
